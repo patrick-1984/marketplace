@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Claude Code plugins by patrick-1984.",
-    "version": "0.5.3"
+    "version": "0.5.4"
   },
   "plugins": [
     {
@@ -69,7 +69,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/patrick-1984/ai-minion-plugin.git",
-        "ref": "v0.5.2"
+        "ref": "v0.5.3"
       },
       "description": "Operate Minion from Claude Code: in a master session or a session with grants, see what it can reach, read other sessions, prompt other agents, and allow the Minion commands for master sessions. Ordinary sessions are told nothing.",
       "homepage": "https://github.com/patrick-1984/ai-minion-plugin",
@@ -82,7 +82,7 @@
         "agents",
         "remote control"
       ],
-      "version": "0.5.2"
+      "version": "0.5.3"
     },
     {
       "name": "minion-app",
@@ -90,8 +90,8 @@
         "source": "git-subdir",
         "url": "https://github.com/patrick-1984/ai-minion-plugin.git",
         "path": "app",
-        "ref": "v0.5.2",
-        "sha": "34b666a0307ced23ad9887913ba50ee2534b5ebb"
+        "ref": "v0.5.3",
+        "sha": "f6dfde0e5f6524316195cfaf4f2604fc38376b44"
       },
       "description": "The Claude desktop app as a Minion Worker of its own: Cowork on this computer lists, reads and prompts your Minion terminal and agent sessions, within the grants of your Minion Hub (Duet: to be confirmed on your PC, see the guide's Duet check). Windows and macOS.",
       "homepage": "https://github.com/patrick-1984/ai-minion/blob/main/docs/guides/claude-desktop.md",
@@ -103,7 +103,7 @@
         "sessions",
         "agents"
       ],
-      "version": "0.33.2"
+      "version": "0.34.0"
     }
   ]
 }
