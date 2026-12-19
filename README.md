@@ -69,13 +69,13 @@ release procedure. The marketplace publish workflow creates a GitHub release/tag
 <!-- BEGIN plugin versions -->
 ## Plugin versions
 
-Marketplace version: **0.5.13**
+Marketplace version: **0.5.14**
 
 | Plugin | Version | Pinned source |
 |---|---|---|
 | `blink-debugger` | 0.3.0 | [https://github.com/patrick-1984/blink-debugger](https://github.com/patrick-1984/blink-debugger) · `v0.3.0` |
 | `minion-app` | 0.35.0 | [https://github.com/patrick-1984/ai-minion-plugin](https://github.com/patrick-1984/ai-minion-plugin) · `v0.5.5` |
-| `minion-control` | 0.5.12 | [https://github.com/patrick-1984/ai-minion-plugin](https://github.com/patrick-1984/ai-minion-plugin) · `v0.5.12` |
+| `minion-control` | 0.5.13 | [https://github.com/patrick-1984/ai-minion-plugin](https://github.com/patrick-1984/ai-minion-plugin) · `v0.5.13` |
 | `usb-checker` | 0.1.1 | [https://github.com/patrick-1984/usb-checker](https://github.com/patrick-1984/usb-checker) · `v0.1.1` |
 | `web-blink` | 0.21.3 | [https://github.com/patrick-1984/web-blink](https://github.com/patrick-1984/web-blink) · `v0.21.3` |
 <!-- END plugin versions -->
